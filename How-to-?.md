@@ -30,11 +30,11 @@
 5. เมื่อแก้ไขเสร็จแล้ว ให้ลองทำการเข้าสู่หน้าเว็บไซต์
 
 **# การเข้าใช้งาน**
-     * **เข้าสู่ระบบ Admin** ( StockItemCSKKU/admin.php )
-               Username : admin
-               Password : 1234
-     * **เข้าสู่ระบบ User** ( StockItemCSKKU/index.php )
-               สามารถลงทะเบียนเพื่อเข้าใช้งานในระบบ User ได้
+      1. **เข้าสู่ระบบ Admin** ( StockItemCSKKU/admin.php )
+               * Username : admin
+               * Password : 1234
+      2. **เข้าสู่ระบบ User** ( StockItemCSKKU/index.php )
+               * สามารถลงทะเบียนเพื่อเข้าใช้งานในระบบ User ได้
 
 **# ข้อตกลงการนำไปใช้งาน**
       * สามารถพัฒนาต่อยอดได้
