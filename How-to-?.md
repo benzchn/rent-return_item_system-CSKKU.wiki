@@ -22,10 +22,15 @@
 	- config/dbconnect.php
 	- user/php_action/db_connect.php
 	- admin/php_action/db_connect.php
+
     โดยแก้ไขตามนี้
+
            $localhost = " host เซิฟเวอร์ ";
+
            $username = " ชื่อผู้ใช้เข้าฐานข้อมูล ";
+
            $password = " รหัสผ่าน ";
+
            $dbname = " ชื่อตารางฐานข้อมูล ";
 5. เมื่อแก้ไขเสร็จแล้ว ให้ลองทำการเข้าสู่หน้าเว็บไซต์
 
